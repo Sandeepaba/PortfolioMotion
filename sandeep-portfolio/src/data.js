@@ -67,6 +67,14 @@ export const experience = [
 
 export const projects = [
   {
+    name: "CodeClash Hackathon Management",
+    type: "Full-Stack Event Management Platform",
+    desc: "A full-stack platform for managing CodeClash hackathons. It brings the event experience together in one place with a responsive frontend and backend-powered workflows for participants and organizers.",
+    tech: ["Full Stack", "Hackathon Management", "Event Platform", "Responsive Design"],
+    live: "https://event-management-client-psi.vercel.app/",
+    code: "https://github.com/Sandeepaba/CodeClash.git",
+  },
+  {
     name: "Crypto Dashboard",
     type: "Analytics Dashboard",
     desc: "A React-based cryptocurrency dashboard that displays live market data using the CoinGecko API. Users can check coin prices, track price changes, view historical charts, search for coins, and compare two cryptocurrencies.",

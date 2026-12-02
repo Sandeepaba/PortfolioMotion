@@ -50,7 +50,7 @@ function Card3D({ p, i }) {
             </div>
             <div className="mt-auto flex gap-2 pt-5">
               <a href={p.live} target="_blank" rel="noopener noreferrer" className="rounded-full bg-black px-4 py-2 text-xs font-bold text-white dark:bg-white dark:text-black">Live demo</a>
-              <a href={p.code} target="_blank" rel="noopener noreferrer" className="rounded-full border border-black/15 px-4 py-2 text-xs font-bold dark:border-white/20">Source code</a>
+              {p.code && <a href={p.code} target="_blank" rel="noopener noreferrer" className="rounded-full border border-black/15 px-4 py-2 text-xs font-bold dark:border-white/20">Source code</a>}
             </div>
           </div>
         </div>
